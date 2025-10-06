@@ -1,52 +1,53 @@
-# Interview Tutor Backend
+# 🤖 AI Interview Tutor
 
-Backend for **Interview Tutor**, an AI-powered platform to help users prepare for technical interviews, manage their resumes, and interact via chat. This project provides the API and server logic for handling users, resumes, chat functionality, and AI-powered interview assistance, fully containerized with Docker for easy deployment.
-
----
-
-## Project Overview
-
-**Interview Tutor** is designed to help developers and job seekers:  
-
-- Upload and manage resumes  
-- View their resumes securely  
-- Communicate via chat for interview preparation or feedback  
-- Get AI-powered interview guidance and tips  
-- Handle authentication and user profiles  
-
-The backend serves data to a frontend React application and manages all business logic, including AI features for smarter interview preparation.
+**AI Interview Tutor** is a smart web platform that helps users prepare for interviews using **Artificial Intelligence**.  
+It analyzes resumes, understands job profiles, and generates **custom interview questions, notes, and interactive AI chat** — all personalized for each user.
 
 ---
 
-## Features
+## 🧭 Overview
 
-- **User Authentication:**  
-  - Register, login, logout  
-  - JWT-based authentication with secure tokens  
+This project demonstrates a full-stack **AI-integrated interview preparation system** with:
+- Secure **JWT-based authentication**
+- Resume upload and **vector embedding** storage in **QdrantDB**
+- **Groq AI API** for LLM-based content generation
+- Interactive **AI chat** that understands user resumes
+- **Dockerized backend** for easy deployment
 
-- **Profile Management:**  
-  - View and edit user profile  
-  - Follow/unfollow functionality  
-
-- **Resume Handling:**  
-  - Upload resumes (PDF)  
-  - Secure preview of resumes via API  
-
-- **Chat & AI Functionality:**  
-  - Send and receive messages  
-  - AI-powered responses for interview practice and guidance  
-
-- **Containerized Deployment:**  
-  - Dockerized for production deployment  
+It’s designed as a showcase of practical AI + web integration and backend engineering skills.
 
 ---
 
-## Tech Stack
+## ⚙️ Key Features
 
-- **Backend:** Node.js, Express.js  
-- **Database:** MongoDB with Mongoose, Qdrant (for AI embeddings)  
-- **AI:** OpenAI API / AI-assisted chat for interview preparation  
-- **Authentication:** JWT (JSON Web Tokens)  
-- **Containerization:** Docker  
-- **HTTP Client:** Axios for API calls  
-- **Environment Management:** dotenv  
+### 🔐 Authentication
+- User registration, login, logout with **JWT-based session management**
+- Protected routes and token validation middleware
+
+### 📄 Resume Intelligence
+- Upload resume (PDF)
+- Resume is parsed and embedded using **vector embeddings**
+- Stored in **QdrantDB** for contextual AI interactions
+
+### 🧠 AI-Powered Capabilities
+- Generates **interview questions** based on resume and job role
+- Creates **concise, role-specific notes**
+- Offers **AI chat** with context from user’s own resume
+- Powered by **Groq AI API** (LLM)
+
+### 💬 Chat with AI
+- Users can ask questions about their resume, role, or interview preparation
+- AI retrieves semantic context from embeddings to give personalized answers
+
+---
+
+## 🧩 Tech Stack
+
+| Layer | Technologies |
+|-------|---------------|
+| **Frontend** | React (Vite), Tailwind CSS, Axios |
+| **Backend** | Node.js, Express.js |
+| **Database** | MongoDB (User data), QdrantDB (Vector embeddings) |
+| **AI/LLM** | Groq AI API |
+| **Auth** | JWT |
+| **Deployment** | Docker, Render (Backend), Render (Frontend) |
